@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kulüp Senkron | Yönetim Paneli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top admin-nav">
+      <div class="container">
+        <a class="navbar-brand" href="yonetim.html"><span class="logo-cizgi">/</span><span class="logo-yazi">senkron<br>yönetim</span></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-label="Menüyü aç">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ml-auto align-items-lg-center">
+            <li class="nav-item"><button id="temaBtn" class="btn btn-sm" type="button" title="Açık temaya geç" aria-label="Temayı değiştir">☀️</button></li>
+            <li class="nav-item"><a class="btn btn-sm btn-cizgi ml-lg-2" href="index.html">Çıkış Yap</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="panel-alan">
+    <div class="container">
+      <div class="row">
+        <aside class="col-lg-3 mb-4">
+          <div class="panel-yan">
+            <div class="profil">
+              <img src="img/uye-mehmet-ege.jpg" class="rounded-circle" alt="Mehmet Ege Sarıgöl" width="46" height="46">
+              <div><b>Mehmet Ege Sarıgöl</b><small>Kariyer ve Sponsorluk</small></div>
+            </div>
+            <p class="etiket">Yönetim</p>
+            <nav class="nav flex-lg-column panel-menu">
+              <a class="nav-link active" data-toggle="tab" href="#genelPanel">Genel Bakış</a>
+              <a class="nav-link" data-toggle="tab" href="#gorevPanel">Görevler <span class="badge badge-primary" id="menuGorev">0</span></a>
+              <a class="nav-link" data-toggle="tab" href="#etkinlikPanel">Etkinlikler</a>
+              <a class="nav-link" data-toggle="tab" href="#uyePanel">Üyeler ve Ekip</a>
+              <a class="nav-link" data-toggle="tab" href="#duyuruPanel">Duyurular</a>
+            </nav>
+            <p class="etiket">Kısayollar</p>
+            <a class="panel-kisayol" href="index.html" target="_blank">Siteyi görüntüle ↗</a>
+            <a class="panel-kisayol" href="iletisim.html" target="_blank">Başvuru formu ↗</a>
+          </div>
+        </aside>
+
+        <div class="col-lg-9">
+          <div id="panelMesaj"></div>
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="genelPanel">
+              <div class="bolum-baslik">
+                <div>
+                  <p class="etiket">00 / Genel bakış</p>
+                  <h2>Hoş geldin, Mehmet Ege.</h2>
+                </div>
+                <p>18 Aralık 2026 · Güz dönemi 13. hafta</p>
+              </div>
+              <div class="istatistik mt-0 mb-4">
+                <div><b id="toplamUye">0</b><small>kayıtlı üye</small></div>
+                <div><b id="yaklasanEtkinlik">0</b><small>yayındaki etkinlik</small></div>
+                <div><b id="aktifGorev">0</b><small>aktif görev</small></div>
+                <div><b id="yayindakiDuyuru">0</b><small>yayındaki duyuru</small></div>
+              </div>
+              <div class="row">
+                <div class="col-md-7 mb-4">
+                  <div class="panel-kutu h-100">
+                    <h4>Görev ilerlemesi</h4>
+                    <p class="kart-not" id="ilerlemeYazi">0 / 0 görev tamamlandı</p>
+                    <div class="progress">
+                      <div class="progress-bar" id="gorevIlerleme" style="width:0%"></div>
+                    </div>
+                    <h4 class="mt-4">Bu hafta</h4>
+                    <ul class="list-group list-group-flush">
+                      <li class="list-group-item"><span class="kart-not">Pzt 17.00</span> Yönetim kurulu haftalık toplantısı</li>
+                      <li class="list-group-item"><span class="kart-not">Çar 15.00</span> Hackathon sponsor görüşmesi</li>
+                      <li class="list-group-item"><span class="kart-not">Cum 15.00</span> Genel kurul ön hazırlığı</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-md-5 mb-4">
+                  <div class="panel-kutu h-100">
+                    <h4>Son işlemler</h4>
+                    <ul class="list-group list-group-flush" id="islemGecmisi">
+                      <li class="list-group-item"><span class="kart-not">Dün</span> Duru Kankaz tutanak görevini tamamladı.</li>
+                      <li class="list-group-item"><span class="kart-not">Dün</span> "Siber Güvenlik Semineri" taslak olarak eklendi.</li>
+                      <li class="list-group-item"><span class="kart-not">2 gün önce</span> Genel kurul duyurusu yayınlandı.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-pane fade" id="gorevPanel">
+              <div class="bolum-baslik">
+                <div>
+                  <p class="etiket">01 / Görevler</p>
+                  <h2>Görev atama ve takip</h2>
+                </div>
+                <input type="search" class="form-control tablo-ara" id="gorevAra" placeholder="Görevlerde ara" aria-label="Görevlerde ara">
+              </div>
+              <div class="panel-kutu">
+                  <h4>Görev ata ve takip et</h4>
+                  <div class="form-row" id="gorevForm">
+                    <div class="form-group col-md-3">
+                      <label for="gorevBaslik">Görev başlığı</label>
+                      <input type="text" class="form-control" id="gorevBaslik" placeholder="Örn. Hackathon jürisini belirle">
+                    </div>
+                    <div class="form-group col-md-3">
+                      <label for="gorevSorumlu">Sorumlu</label>
+                      <select class="form-control" id="gorevSorumlu">
+                        <option value="">Üye seçin</option>
+                        <option>Mehmet Ege Sarıgöl</option>
+                        <option>Arda Daban</option>
+                        <option>Duru Kankaz</option>
+                        <option>İdil Yaman</option>
+                        <option>Hasan Çabuk</option>
+                        <option>Can Öztürk</option>
+                        <option>Ayşe Şahin</option>
+                        <option>Emre Koç</option>
+                        <option>Deniz Aydın</option>
+                        <option>Furkan Polat</option>
+                      </select>
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label for="gorevTarih">Son tarih</label>
+                      <input type="date" class="form-control" id="gorevTarih">
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label for="gorevOncelik">Öncelik</label>
+                      <select class="form-control" id="gorevOncelik">
+                        <option>Yüksek</option>
+                        <option>Orta</option>
+                        <option>Düşük</option>
+                      </select>
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label>&nbsp;</label>
+                      <button type="button" class="btn btn-ana btn-block" id="gorevKaydet" onclick="kaydet('gorev')">Ekle</button>
+                    </div>
+                  </div>
+                  <div class="table-responsive">
+                    <table class="table table-hover" id="gorevTablo">
+                      <thead>
+                        <tr><th>Görev</th><th>Sorumlu</th><th>Son Tarih</th><th>Öncelik</th><th>Durum</th><th>İşlem</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>Hackathon afişlerini Instagram'da paylaş</td><td>Hasan Çabuk</td><td>20.01.2027</td><td>Yüksek</td><td><span class="badge badge-warning">Devam ediyor</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Git atölyesi sunumunu hazırla</td><td>İdil Yaman</td><td>25.02.2027</td><td>Orta</td><td><span class="badge badge-warning">Devam ediyor</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Sponsor firmalara davet e-postası gönder</td><td>Mehmet Ege Sarıgöl</td><td>15.01.2027</td><td>Yüksek</td><td><span class="badge badge-warning">Devam ediyor</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Genel kurul tutanak taslağını yaz</td><td>Duru Kankaz</td><td>08.01.2027</td><td>Düşük</td><td><span class="badge badge-success">Tamamlandı</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+              </div>
+            </div>
+
+            <div class="tab-pane fade" id="etkinlikPanel">
+              <div class="bolum-baslik">
+                <div>
+                  <p class="etiket">02 / Etkinlikler</p>
+                  <h2>Etkinlik yönetimi</h2>
+                </div>
+                <input type="search" class="form-control tablo-ara" id="etkinlikAra" placeholder="Etkinliklerde ara" aria-label="Etkinliklerde ara">
+              </div>
+              <div class="panel-kutu">
+                  <h4>Etkinlik ekle veya güncelle</h4>
+                  <div class="form-row" id="etkinlikForm">
+                    <div class="form-group col-md-4">
+                      <label for="etkinlikAd">Etkinlik adı</label>
+                      <input type="text" class="form-control" id="etkinlikAd" placeholder="Örn. Siber Güvenlik Semineri">
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label for="etkinlikKategori">Kategori</label>
+                      <select class="form-control" id="etkinlikKategori">
+                        <option>Teknik</option>
+                        <option>Kariyer</option>
+                        <option>Sosyal</option>
+                        <option>Gezi</option>
+                      </select>
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label for="etkinlikTarih">Tarih</label>
+                      <input type="date" class="form-control" id="etkinlikTarih">
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label for="etkinlikYer">Yer</label>
+                      <input type="text" class="form-control" id="etkinlikYer" placeholder="Örn. A-101">
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label>&nbsp;</label>
+                      <button type="button" class="btn btn-ana btn-block" id="etkinlikKaydet" onclick="kaydet('etkinlik')">Ekle</button>
+                    </div>
+                  </div>
+                  <div class="table-responsive">
+                    <table class="table table-hover" id="etkinlikTablo">
+                      <thead>
+                        <tr><th>Etkinlik</th><th>Kategori</th><th>Tarih</th><th>Yer</th><th>Durum</th><th>İşlem</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>Senkron Hackathon 2027</td><td>Teknik</td><td>14.02.2027</td><td>Mühendislik Fakültesi</td><td><span class="badge badge-success">Yayında</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Mezunlarla Kariyer Söyleşisi</td><td>Kariyer</td><td>21.02.2027</td><td>Konferans Salonu</td><td><span class="badge badge-success">Yayında</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Git ve GitHub Atölyesi</td><td>Teknik</td><td>04.03.2027</td><td>Bilgisayar Laboratuvarı 2</td><td><span class="badge badge-success">Yayında</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Siber Güvenlik Semineri</td><td>Teknik</td><td>08.04.2027</td><td>A-101</td><td><span class="badge badge-secondary">Taslak</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+              </div>
+            </div>
+
+            <div class="tab-pane fade" id="uyePanel">
+              <div class="bolum-baslik">
+                <div>
+                  <p class="etiket">03 / Üyeler</p>
+                  <h2>Üye listesi ve ekip</h2>
+                </div>
+                <input type="search" class="form-control tablo-ara" id="uyeAra" placeholder="Üyelerde ara" aria-label="Üyelerde ara">
+              </div>
+              <div class="panel-kutu">
+                  <h4>Üye ekle veya rol güncelle</h4>
+                  <div class="form-row" id="uyeForm">
+                    <div class="form-group col-md-4">
+                      <label for="uyeAd">Ad soyad</label>
+                      <input type="text" class="form-control" id="uyeAd" placeholder="Örn. Ali Kara">
+                    </div>
+                    <div class="form-group col-md-3">
+                      <label for="uyeRol">Rol</label>
+                      <select class="form-control" id="uyeRol">
+                        <option>Etkinlik Koordinatörü</option>
+                        <option>Kariyer ve Sponsorluk Sorumlusu</option>
+                        <option>Genel Sekreter</option>
+                        <option>Teknik Koordinatör</option>
+                        <option>Sosyal Medya Sorumlusu</option>
+                        <option>Komite Sorumlusu</option>
+                        <option>Üye</option>
+                      </select>
+                    </div>
+                    <div class="form-group col-md-3">
+                      <label for="uyeBolum">Bölüm</label>
+                      <select class="form-control" id="uyeBolum">
+                        <option>Yazılım Mühendisliği</option>
+                        <option>Bilgisayar Mühendisliği</option>
+                        <option>Elektrik-Elektronik Mühendisliği</option>
+                        <option>Yönetim Bilişim Sistemleri</option>
+                      </select>
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label>&nbsp;</label>
+                      <button type="button" class="btn btn-ana btn-block" id="uyeKaydet" onclick="kaydet('uye')">Ekle</button>
+                    </div>
+                  </div>
+                  <div class="table-responsive">
+                    <table class="table table-hover" id="uyeTablo">
+                      <thead>
+                        <tr><th>Ad Soyad</th><th>Rol</th><th>Bölüm</th><th>İşlem</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>Mehmet Ege Sarıgöl</td><td>Kariyer ve Sponsorluk Sorumlusu</td><td>Yazılım Mühendisliği</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Arda Daban</td><td>Etkinlik Koordinatörü</td><td>Yazılım Mühendisliği</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Duru Kankaz</td><td>Genel Sekreter</td><td>Yazılım Mühendisliği</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>İdil Yaman</td><td>Teknik Koordinatör</td><td>Yazılım Mühendisliği</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Hasan Çabuk</td><td>Sosyal Medya Sorumlusu</td><td>Yazılım Mühendisliği</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Can Öztürk</td><td>Komite Sorumlusu</td><td>Bilgisayar Mühendisliği</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Ayşe Şahin</td><td>Üye</td><td>Yazılım Mühendisliği</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Emre Koç</td><td>Üye</td><td>Elektrik-Elektronik Mühendisliği</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Deniz Aydın</td><td>Üye</td><td>Yönetim Bilişim Sistemleri</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Furkan Polat</td><td>Üye</td><td>Yazılım Mühendisliği</td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+              </div>
+            </div>
+
+            <div class="tab-pane fade" id="duyuruPanel">
+              <div class="bolum-baslik">
+                <div>
+                  <p class="etiket">04 / Duyurular</p>
+                  <h2>Duyuru yönetimi</h2>
+                </div>
+                <input type="search" class="form-control tablo-ara" id="duyuruAra" placeholder="Duyurularda ara" aria-label="Duyurularda ara">
+              </div>
+              <div class="panel-kutu">
+                  <h4>Duyuru yayınla</h4>
+                  <div class="form-row" id="duyuruForm">
+                    <div class="form-group col-md-3">
+                      <label for="duyuruBaslik">Başlık</label>
+                      <input type="text" class="form-control" id="duyuruBaslik" placeholder="Örn. Final haftası çalışma saatleri">
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label for="duyuruKategori">Kategori</label>
+                      <select class="form-control" id="duyuruKategori">
+                        <option>Önemli</option>
+                        <option>Üyelik</option>
+                        <option>Kariyer</option>
+                        <option>Genel</option>
+                      </select>
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label for="duyuruTarih">Yayın tarihi</label>
+                      <input type="date" class="form-control" id="duyuruTarih">
+                    </div>
+                    <div class="form-group col-md-3">
+                      <label for="duyuruMetin">Duyuru metni</label>
+                      <textarea class="form-control" id="duyuruMetin" rows="1" placeholder="Kısa duyuru metni"></textarea>
+                    </div>
+                    <div class="form-group col-md-2">
+                      <label>&nbsp;</label>
+                      <button type="button" class="btn btn-ana btn-block" id="duyuruKaydet" onclick="kaydet('duyuru')">Ekle</button>
+                    </div>
+                  </div>
+                  <div class="table-responsive">
+                    <table class="table table-hover" id="duyuruTablo">
+                      <thead>
+                        <tr><th>Başlık</th><th>Kategori</th><th>Tarih</th><th>Metin</th><th>Durum</th><th>İşlem</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>Genel kurul tarihi belli oldu</td><td>Önemli</td><td>18.12.2026</td><td>Olağan genel kurul 8 Ocak 2027 saat 15.00'te A-101 salonunda.</td><td><span class="badge badge-success">Yayında</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Bahar dönemi komite başvuruları açıldı</td><td>Üyelik</td><td>15.12.2026</td><td>Başvurular 10 Ocak 2027'ye kadar iletişim formundan alınıyor.</td><td><span class="badge badge-success">Yayında</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Mentorluk programı başlıyor</td><td>Kariyer</td><td>11.12.2026</td><td>Üst sınıflar birinci sınıflara haftalık mentorluk verecek.</td><td><span class="badge badge-success">Yayında</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                        <tr><td>Bahar şenliği gönüllü çağrısı</td><td>Genel</td><td>05.01.2027</td><td>Şenlik organizasyonunda görev almak isteyen gönüllüler aranıyor.</td><td><span class="badge badge-secondary">Taslak</span> <button type="button" class="btn btn-sm btn-link durum">Değiştir</button></td><td><button type="button" class="btn btn-sm btn-outline-primary duzenle">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger sil">Sil</button></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container alt-bilgi">
+      <p><span class="logo-cizgi">/</span> Kulüp Senkron Yönetim Paneli &copy; 2026</p>
+      <p>Yalnızca yetkili kulüp yöneticileri içindir.</p>
+    </div>
+  </footer>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

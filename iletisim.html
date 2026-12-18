@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kulüp Senkron | İletişim ve Üyelik Başvurusu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="logo-cizgi">/</span><span class="logo-yazi">kulüp<br>senkron</span></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-label="Menüyü aç">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ml-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Kulüp</a>
+              <div class="dropdown-menu">
+                <a class="dropdown-item" href="hakkimizda.html">Hakkımızda</a>
+                <a class="dropdown-item" href="ekip.html">Yönetim Ekibi</a>
+                <a class="dropdown-item" href="etkinlikler.html">Etkinlikler</a>
+                <a class="dropdown-item" href="duyurular.html">Duyurular</a>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link active" href="iletisim.html">İletişim</a></li>
+            <li class="nav-item"><button id="temaBtn" class="btn btn-sm ml-lg-2" type="button" title="Açık temaya geç" aria-label="Temayı değiştir">☀️</button></li>
+            <li class="nav-item"><a class="btn btn-sm giris-btn ml-lg-2" href="giris.html">Giriş Yap</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+    <section class="sayfa-baslik">
+      <div class="container">
+        <p class="etiket">Kulüp / İletişim</p>
+        <h1>İletişim ve üyelik</h1>
+        <p>Kulübe katılmak ya da bize ulaşmak için formu doldurman yeterli.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 mb-4">
+            <form id="basvuruForm">
+              <fieldset>
+                <legend>Başvuru formu</legend>
+                <div id="formSonuc"></div>
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="adSoyad">Ad Soyad</label>
+                    <input type="text" class="form-control" id="adSoyad" name="adSoyad" placeholder="Örn. Ayşe Yılmaz" maxlength="40">
+                    <small class="text-danger hata" id="adSoyadHata"></small>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="eposta">E-posta</label>
+                    <input type="email" class="form-control" id="eposta" name="eposta" placeholder="ad@ogr.klu.edu.tr">
+                    <small class="text-danger hata" id="epostaHata"></small>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="ogrenciNo">Öğrenci Numarası</label>
+                    <input type="number" class="form-control" id="ogrenciNo" name="ogrenciNo" placeholder="10 haneli numara">
+                    <small class="text-danger hata" id="ogrenciNoHata"></small>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="bolum">Bölüm</label>
+                    <select class="form-control" id="bolum" name="bolum">
+                      <option value="">Seçiniz</option>
+                      <option>Yazılım Mühendisliği</option>
+                      <option>Bilgisayar Mühendisliği</option>
+                      <option>Elektrik-Elektronik Mühendisliği</option>
+                      <option>Yönetim Bilişim Sistemleri</option>
+                      <option>Diğer</option>
+                    </select>
+                    <small class="text-danger hata" id="bolumHata"></small>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="sinif">Sınıf</label>
+                  <div class="secenekler">
+                    <label><input type="radio" name="sinif" id="sinif" value="1"> 1. sınıf</label>
+                    <label><input type="radio" name="sinif" value="2"> 2. sınıf</label>
+                    <label><input type="radio" name="sinif" value="3"> 3. sınıf</label>
+                    <label><input type="radio" name="sinif" value="4"> 4. sınıf</label>
+                  </div>
+                  <small class="text-danger hata" id="sinifHata"></small>
+                </div>
+                <div class="form-group">
+                  <label for="ilgi">İlgi Alanları</label>
+                  <div class="secenekler">
+                    <label><input type="checkbox" name="ilgi" id="ilgi" value="web"> Web</label>
+                    <label><input type="checkbox" name="ilgi" value="mobil"> Mobil</label>
+                    <label><input type="checkbox" name="ilgi" value="yapay-zeka"> Yapay Zekâ</label>
+                    <label><input type="checkbox" name="ilgi" value="siber"> Siber Güvenlik</label>
+                    <label><input type="checkbox" name="ilgi" value="oyun"> Oyun Geliştirme</label>
+                  </div>
+                  <small class="text-danger hata" id="ilgiHata"></small>
+                </div>
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="sifre">Şifre</label>
+                    <input type="password" class="form-control" id="sifre" name="sifre" placeholder="En az 8 karakter">
+                    <small class="text-danger hata" id="sifreHata"></small>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="sifreTekrar">Şifre Tekrar</label>
+                    <input type="password" class="form-control" id="sifreTekrar" name="sifreTekrar" placeholder="Şifreyi tekrar yazın">
+                    <small class="text-danger hata" id="sifreTekrarHata"></small>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="mesaj">Mesajın</label>
+                  <textarea class="form-control" id="mesaj" name="mesaj" rows="4" placeholder="Kendinden ve kulüpte neler yapmak istediğinden kısaca bahset."></textarea>
+                  <small class="text-danger hata" id="mesajHata"></small>
+                </div>
+                <div class="form-group form-check">
+                  <input type="checkbox" class="form-check-input" id="kvkk" name="kvkk">
+                  <label class="form-check-label" for="kvkk">Kişisel verilerimin kulüp üyelik işlemleri için kullanılmasını onaylıyorum.</label><br>
+                  <small class="text-danger hata" id="kvkkHata"></small>
+                </div>
+                <button type="button" class="btn btn-ana" onclick="dogrula()">Başvuruyu Gönder</button>
+                <input type="reset" class="btn btn-outline-secondary" value="Temizle">
+              </fieldset>
+            </form>
+          </div>
+          <aside class="col-lg-4">
+            <div class="card mb-4">
+              <div class="card-body">
+                <p class="etiket">İletişim</p>
+                <h4>Bize ulaşın</h4>
+                <p class="text-muted mb-0">Sorularına hafta içi 24 saat içinde dönüş yapıyoruz.</p>
+              </div>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">📍 Kayalı Yerleşkesi, Mühendislik Fakültesi B Blok, Oda 112</li>
+                <li class="list-group-item">✉️ kulupsenkron@klu.edu.tr</li>
+                <li class="list-group-item">🕑 Hafta içi 13.00–17.00</li>
+                <li class="list-group-item">📷 <a href="https://www.instagram.com" target="_blank">@kulupsenkron</a></li>
+              </ul>
+            </div>
+            <div class="cta cta-turuncu">
+              <p class="etiket">Başvurudan sonra</p>
+              <h3>Seni tanışma toplantısına çağıracağız.</h3>
+              <p>Başvurular her pazartesi değerlendiriliyor ve e-postayla dönüş yapılıyor.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  <footer>
+    <div class="container alt-bilgi">
+      <p><span class="logo-cizgi">/</span> Kulüp Senkron &copy; 2026 · Kırklareli Üniversitesi</p>
+      <ul>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="etkinlikler.html">Etkinlikler</a></li>
+        <li><a href="duyurular.html">Duyurular</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

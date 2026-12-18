@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kulüp Senkron | Duyurular</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="logo-cizgi">/</span><span class="logo-yazi">kulüp<br>senkron</span></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-label="Menüyü aç">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ml-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" data-toggle="dropdown">Kulüp</a>
+              <div class="dropdown-menu">
+                <a class="dropdown-item" href="hakkimizda.html">Hakkımızda</a>
+                <a class="dropdown-item" href="ekip.html">Yönetim Ekibi</a>
+                <a class="dropdown-item" href="etkinlikler.html">Etkinlikler</a>
+                <a class="dropdown-item active" href="duyurular.html">Duyurular</a>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="iletisim.html">İletişim</a></li>
+            <li class="nav-item"><button id="temaBtn" class="btn btn-sm ml-lg-2" type="button" title="Açık temaya geç" aria-label="Temayı değiştir">☀️</button></li>
+            <li class="nav-item"><a class="btn btn-sm giris-btn ml-lg-2" href="giris.html">Giriş Yap</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+    <section class="sayfa-baslik">
+      <div class="container">
+        <p class="etiket">Kulüp / Duyurular</p>
+        <h1>Duyurular</h1>
+        <p>Kulüp yönetiminden haberler, kayıt tarihleri ve önemli hatırlatmalar.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 mb-4">
+            <article class="duyuru">
+              <div class="row">
+                <div class="col-md-3 mb-2">
+                  <p class="kart-not mb-2">18 Aralık 2026</p>
+                  <span class="badge badge-danger">Önemli</span>
+                </div>
+                <div class="col-md-9">
+                  <h4>Genel kurul tarihi belli oldu</h4>
+                  <p class="text-muted mb-0">Olağan genel kurulumuz 8 Ocak 2027 Cuma günü saat 15.00'te A-101 salonunda yapılacaktır. Yeni yönetim kurulu seçileceği için tüm üyelerimizi bekliyoruz.</p>
+                </div>
+              </div>
+            </article>
+            <article class="duyuru">
+              <div class="row">
+                <div class="col-md-3 mb-2">
+                  <p class="kart-not mb-2">15 Aralık 2026</p>
+                  <span class="badge badge-primary">Üyelik</span>
+                </div>
+                <div class="col-md-9">
+                  <h4>Bahar dönemi komite başvuruları açıldı</h4>
+                  <p class="text-muted mb-0">Yazılım, etkinlik, kariyer ve tanıtım komitelerine katılmak isteyen üyelerimiz 10 Ocak 2027'ye kadar iletişim sayfasındaki formdan başvurabilir.</p>
+                </div>
+              </div>
+            </article>
+            <article class="duyuru">
+              <div class="row">
+                <div class="col-md-3 mb-2">
+                  <p class="kart-not mb-2">11 Aralık 2026</p>
+                  <span class="badge badge-success">Kariyer</span>
+                </div>
+                <div class="col-md-9">
+                  <h4>Mentorluk programı başlıyor</h4>
+                  <p class="text-muted mb-0">Üst sınıf öğrencilerimiz birinci sınıflara dönem boyunca haftalık mentorluk verecek. Eşleştirmeler başvuru sırasına göre yapılacak.</p>
+                </div>
+              </div>
+            </article>
+            <article class="duyuru">
+              <div class="row">
+                <div class="col-md-3 mb-2">
+                  <p class="kart-not mb-2">4 Aralık 2026</p>
+                  <span class="badge badge-info">Etkinlik</span>
+                </div>
+                <div class="col-md-9">
+                  <h4>Senkron Hackathon 2027 kayıtları açıldı</h4>
+                  <p class="text-muted mb-0">14 Şubat'ta yapılacak hackathon için 4 kişilik takımlarla kayıtlar başladı. Kontenjan 30 takımla sınırlı.</p>
+                </div>
+              </div>
+            </article>
+            <article class="duyuru">
+              <div class="row">
+                <div class="col-md-3 mb-2">
+                  <p class="kart-not mb-2">27 Kasım 2026</p>
+                  <span class="badge badge-secondary">Genel</span>
+                </div>
+                <div class="col-md-9">
+                  <h4>Kulüp odası çalışma saatleri güncellendi</h4>
+                  <p class="text-muted mb-0">Final haftası boyunca B Blok 112 numaralı kulüp odası hafta içi 10.00–20.00 saatleri arasında açık olacak.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <aside class="col-lg-4">
+            <div class="card">
+              <div class="card-body">
+                <p class="etiket">Takvim</p>
+                <h4>Yaklaşan tarihler</h4>
+              </div>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">Genel kurul <span class="badge badge-danger">8 Ocak</span></li>
+                <li class="list-group-item">Komite başvurusu son gün <span class="badge badge-primary">10 Ocak</span></li>
+                <li class="list-group-item">Senkron Hackathon 2027 <span class="badge badge-success">14 Şubat</span></li>
+              </ul>
+            </div>
+            <div class="alert alert-info mt-3">Duyuruları anında öğrenmek için Instagram hesabımızı takip edebilirsin.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  <footer>
+    <div class="container alt-bilgi">
+      <p><span class="logo-cizgi">/</span> Kulüp Senkron &copy; 2026 · Kırklareli Üniversitesi</p>
+      <ul>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="etkinlikler.html">Etkinlikler</a></li>
+        <li><a href="duyurular.html">Duyurular</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

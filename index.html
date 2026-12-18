@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kulüp Senkron | Ana Sayfa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="logo-cizgi">/</span><span class="logo-yazi">kulüp<br>senkron</span></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-label="Menüyü aç">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ml-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Ana Sayfa</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Kulüp</a>
+              <div class="dropdown-menu">
+                <a class="dropdown-item" href="hakkimizda.html">Hakkımızda</a>
+                <a class="dropdown-item" href="ekip.html">Yönetim Ekibi</a>
+                <a class="dropdown-item" href="etkinlikler.html">Etkinlikler</a>
+                <a class="dropdown-item" href="duyurular.html">Duyurular</a>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="iletisim.html">İletişim</a></li>
+            <li class="nav-item"><button id="temaBtn" class="btn btn-sm ml-lg-2" type="button" title="Açık temaya geç" aria-label="Temayı değiştir">☀️</button></li>
+            <li class="nav-item"><a class="btn btn-sm giris-btn ml-lg-2" href="giris.html">Giriş Yap</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+    <section class="hero">
+      <div class="container hero-icerik">
+        <h1>Burası <span>/senkron</span>.</h1>
+        <p class="lead">Kırklareli Üniversitesi'nin öğrenciler tarafından yürütülen yazılım ve teknoloji topluluğu.</p>
+        <a href="iletisim.html" class="btn btn-ana btn-lg mr-2 mb-2">Bize katıl</a>
+        <a href="etkinlikler.html" class="btn btn-cizgi btn-lg mb-2">Etkinlikleri gör →</a>
+        <div class="istatistik">
+          <div><b class="sayi">248</b><small>aktif üye</small></div>
+          <div><b class="sayi">36</b><small>düzenlenen etkinlik</small></div>
+          <div><b class="sayi">14</b><small>tamamlanan proje</small></div>
+          <div><b class="sayi">18</b><small>mentor mezun</small></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container mt-4">
+      <div class="alert alert-info">
+        <button type="button" class="close kapat" aria-label="Kapat">&times;</button>
+        <strong>Yeni dönem kayıtları açıldı.</strong> Bahar dönemi komite başvuruları 10 Ocak 2027 tarihine kadar devam ediyor.
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="bolum-baslik">
+          <div>
+            <p class="etiket">01 / Kulüpte hayat</p>
+            <h2>Bir kulüpten fazlası. Bir ekip.</h2>
+          </div>
+          <p>Hackathon geceleri, mezun söyleşileri, doğa yürüyüşleri ve dönem sonu konserleri. Kampüsün üretenleri burada buluşuyor.</p>
+        </div>
+        <div class="mozaik">
+          <figure><img src="img/etkinlik-konferans.jpg" alt="Konferans salonunda sunumu izleyen dinleyiciler"><figcaption>Yapay Zekâ Zirvesi</figcaption></figure>
+          <div class="kareler">
+            <figure><img src="img/etkinlik-kariyer.jpg" alt="Konuşmacıyı dinleyen öğrenciler"><figcaption>Mezun söyleşisi</figcaption></figure>
+            <figure><img src="img/hakkimizda.jpg" alt="Salonda masalarda oturan öğrenciler"><figcaption>Açılış buluşması</figcaption></figure>
+            <figure><img src="img/etkinlik-gezi.jpg" alt="Karlı dağlar ve ormanlık vadi manzarası"><figcaption>Doğa yürüyüşü</figcaption></figure>
+            <figure><img src="img/etkinlik-konser.jpg" alt="Konserde eğlenen kalabalık"><figcaption>Bahar şenliği</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="bolum-baslik">
+          <div>
+            <p class="etiket">02 / Her seviyeye açık</p>
+            <h2>Nereden başlarsan başla, burada sana yer var.</h2>
+          </div>
+          <p>Hiç kod yazmamış olman da, projeni yayına almış olman da fark etmez. Seviyene uygun bir program mutlaka var.</p>
+        </div>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <article class="card program h-100">
+              <img src="img/program-atolye.jpg" class="card-img-top" alt="Masa başında birlikte çalışan gülümseyen öğrenciler">
+              <div class="card-body">
+                <p class="etiket">/atolye</p>
+                <h4>Kodlamayı öğren</h4>
+                <p class="card-text">Haftalık atölyelerde web, mobil ve yapay zekâ konularını uygulamalı öğren; bir üst sınıf mentorla ilerle.</p>
+                <p class="kart-not mb-0">Deneyim gerekmez · Güz ve Bahar</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 mb-4">
+            <article class="card program h-100">
+              <img src="img/program-proje.jpg" class="card-img-top" alt="Duvardaki yapışkan notlarla proje planlayan ekip">
+              <div class="card-body">
+                <p class="etiket">/proje</p>
+                <h4>Gerçek ürün geliştir</h4>
+                <p class="card-text">Bir proje ekibine katıl; kod incelemesi, tasarım toplantıları ve yayın süreçleriyle kampüsün kullandığı uygulamaları geliştir.</p>
+                <p class="kart-not mb-0">Yazılım ve tasarım ekipleri için</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 mb-4">
+            <article class="card program h-100">
+              <img src="img/program-topluluk.jpg" class="card-img-top" alt="Bir söyleşide not alan dinleyiciler">
+              <div class="card-body">
+                <p class="etiket">/topluluk</p>
+                <h4>Sektörle tanış</h4>
+                <p class="card-text">Mezun söyleşileri, firma gezileri, oyun geceleri ve dönem sonu buluşmalarıyla güçlü bir ağ kur.</p>
+                <p class="kart-not mb-0">Tüm bölümlere açık</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="bolum-baslik">
+          <div>
+            <p class="etiket">03 / Yaklaşan etkinlikler</p>
+            <h2>Takvim dolu. Yerini şimdiden ayır.</h2>
+          </div>
+          <a href="etkinlikler.html">Tüm etkinlikler →</a>
+        </div>
+        <div class="row">
+          <div class="col-md-6 col-lg-4 mb-4">
+            <article class="card h-100">
+              <img src="img/etkinlik-hackathon.jpg" class="card-img-top" alt="Bilgisayar başında kod yazan öğrenciler">
+              <div class="card-body">
+                <span class="badge badge-primary">Teknik</span>
+                <h5 class="card-title mt-2">Senkron Hackathon 2027</h5>
+                <p class="etkinlik-bilgi">📅 14 Şubat 2027 · 📍 Mühendislik Fakültesi</p>
+                <p class="card-text">24 saat boyunca takım olarak kampüs sorunlarına yazılım çözümleri üretiyoruz.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 mb-4">
+            <article class="card h-100">
+              <img src="img/etkinlik-kariyer.jpg" class="card-img-top" alt="Konuşmacıyı dinleyen öğrenciler">
+              <div class="card-body">
+                <span class="badge badge-success">Kariyer</span>
+                <h5 class="card-title mt-2">Mezunlarla Kariyer Söyleşisi</h5>
+                <p class="etkinlik-bilgi">📅 21 Şubat 2027 · 📍 Konferans Salonu</p>
+                <p class="card-text">Sektörde çalışan mezunlarımız staj ve ilk iş deneyimlerini anlatıyor.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 mb-4">
+            <article class="card h-100">
+              <img src="img/etkinlik-atolye.jpg" class="card-img-top" alt="Ekranda kod inceleyen iki öğrenci">
+              <div class="card-body">
+                <span class="badge badge-primary">Teknik</span>
+                <h5 class="card-title mt-2">Git ve GitHub Atölyesi</h5>
+                <p class="etkinlik-bilgi">📅 4 Mart 2027 · 📍 Bilgisayar Lab. 2</p>
+                <p class="card-text">Sürüm kontrolüne sıfırdan başlayanlar için uygulamalı iki saatlik eğitim.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5 mb-4">
+            <p class="etiket">04 / Son duyurular</p>
+            <h2>Kulüpten haberler</h2>
+            <p class="text-muted">Başlığa tıklayarak detayı açabilirsin.</p>
+            <a href="duyurular.html" class="btn btn-cizgi">Tüm duyurular →</a>
+          </div>
+          <div class="col-lg-7">
+            <div class="accordion">
+              <div class="card">
+                <div class="card-header">
+                  <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#duyuru1">Genel kurul tarihi belli oldu</button>
+                </div>
+                <div id="duyuru1" class="collapse show">
+                  <div class="card-body">Olağan genel kurulumuz 8 Ocak 2027 Cuma günü saat 15.00'te A-101 salonunda yapılacaktır. Tüm üyelerimizin katılımı beklenmektedir.</div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="card-header">
+                  <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#duyuru2">Mentorluk programı başlıyor</button>
+                </div>
+                <div id="duyuru2" class="collapse">
+                  <div class="card-body">Üst sınıf öğrencilerimiz birinci sınıflara dönem boyunca haftalık mentorluk verecek. Başvurular iletişim sayfasındaki form üzerinden alınıyor.</div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="card-header">
+                  <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#duyuru3">Senkron Hackathon 2027 kayıtları açıldı</button>
+                </div>
+                <div id="duyuru3" class="collapse">
+                  <div class="card-body">Şubat ayındaki hackathon için 4 kişilik takımlarla kayıtlar başladı. Kontenjan 30 takımla sınırlı, erken davranmanı öneririz.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <div class="cta cta-turuncu h-100">
+              <p class="etiket">Öğrenciler için</p>
+              <h3>Bu dönem bizimle üret.</h3>
+              <p>Üyelik tüm yıl boyunca açık ve ücretsiz.</p>
+              <a href="iletisim.html" class="btn btn-koyu">Başvuru yap</a>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div class="cta cta-koyu h-100">
+              <p class="etiket">Hackathon · Şubat 2027</p>
+              <h3>İlk satırdan demo gününe.</h3>
+              <p>24 saatte takımınla bir fikri çalışan bir ürüne dönüştür.</p>
+              <a href="etkinlikler.html" class="btn btn-ana">Detayları gör</a>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div class="cta cta-krem h-100">
+              <p class="etiket">Firmalar için</p>
+              <h3>Geleceğin geliştiricileriyle tanışın.</h3>
+              <p>Teknik söyleşi, staj ve sponsorluk iş birlikleri için bize yazın.</p>
+              <a href="iletisim.html" class="btn btn-koyu">Sponsor ol</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <footer>
+    <div class="container alt-bilgi">
+      <p><span class="logo-cizgi">/</span> Kulüp Senkron &copy; 2026 · Kırklareli Üniversitesi</p>
+      <ul>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="etkinlikler.html">Etkinlikler</a></li>
+        <li><a href="duyurular.html">Duyurular</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
